@@ -1,8 +1,20 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import fs from "node:fs";
+import path from "node:path";
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    react(),
+    {
+      name: "copy-existing-portfolio-assets",
+      closeBundle() {
+        const source = path.resolve("assets");
+        const destination = path.resolve("dist/assets");
+        if (fs.existsSync(source)) fs.cpSync(source, destination, { recursive: true });
+      }
+    }
+  ],
   build: {
     rollupOptions: {
       input: {
