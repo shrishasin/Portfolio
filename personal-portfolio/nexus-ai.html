@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Nexus AI — A unified AI platform where you can get responses from multiple AI models in one place.">
+  <title>Nexus AI | Shrisha Sinha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Shrisha home"><span class="brand-mark">S<span>.</span></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html#about">About me</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Portfolio</a>
+      <a class="nav-contact" href="index.html#contact">Contact me <span>↗</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="project-page-hero">
+      <a class="project-back" href="index.html#projects">← BACK TO PORTFOLIO</a>
+      <div class="project-page-grid">
+        <div class="project-page-copy reveal">
+          <p class="eyebrow">PROJECT 03 · AI INTERFACE · REACT</p>
+          <h1>Nexus <em>AI.</em></h1>
+          <p class="project-page-lead">A unified AI platform where you can get responses from multiple AI models — ChatGPT, Claude, Gemini, and more — at one place. Compare, explore, and find the best answer faster from a single prompt.</p>
+          <div class="tag-list"><span>React</span><span>JavaScript</span><span>CSS</span><span>API</span></div>
+          <div class="project-page-actions">
+            <a class="button button-primary" href="https://github.com/shrishasin" target="_blank" rel="noopener noreferrer">View GitHub profile <span>↗</span></a>
+            <a class="button button-ghost" href="index.html#projects">All projects</a>
+          </div>
+        </div>
+        <div class="project-page-frame reveal">
+          <img src="assets/project-nexus-ai.jpg" alt="Nexus AI unified multi-model workspace preview">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-kicker reveal">PROJECT OVERVIEW &amp; CAPABILITIES</div>
+      <div class="section-heading reveal">
+        <h2>One prompt. <em>Multiple AI responses.</em></h2>
+        <p>Designed to eliminate tab-switching between separate AI assistants by sending one query simultaneously and presenting model outputs side-by-side.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-num">01 / CAPABILITY</span>
+          <h3>Multiple AI Models</h3>
+          <p>Connects leading AI assistants—such as ChatGPT, Claude, and Gemini—inside one unified interface so users can query different models effortlessly.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">02 / CAPABILITY</span>
+          <h3>Side-by-Side Responses</h3>
+          <p>Displays responses in parallel cards beneath the prompt bar, making it easy to compare accuracy, tone, depth, and reasoning at a glance.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">03 / CAPABILITY</span>
+          <h3>Fast &amp; Interactive</h3>
+          <p>Built around a single-prompt generation flow with quick copy and response inspection controls so users can iterate and find the best answer faster.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">04 / CAPABILITY</span>
+          <h3>Modern UI</h3>
+          <p>Features a sleek dark interface with glowing accents, clear navigation, and responsive multi-column cards optimized for readability.</p>
+        </article>
+      </div>
+
+      <div class="project-pager reveal">
+        <a class="pager-card" href="crediverify.html">
+          <small>← PREVIOUS PROJECT</small>
+          <strong>02 / CrediVerify</strong>
+        </a>
+        <a class="pager-card" href="index.html#projects">
+          <small>PORTFOLIO →</small>
+          <strong>Back to All Projects</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html#home"><span class="brand-mark">S<span>.</span></span></a><p>Designed &amp; built with curiosity.</p><span>© <span id="year"></span> Shrisha Sinha</span><a class="back-top" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

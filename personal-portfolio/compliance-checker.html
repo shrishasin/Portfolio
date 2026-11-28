@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Legal Metrology Checker — An intelligent tool to verify e-commerce product listings for Legal Metrology compliance in India.">
+  <title>Legal Metrology Checker | Shrisha Sinha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Shrisha home"><span class="brand-mark">S<span>.</span></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html#about">About me</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Portfolio</a>
+      <a class="nav-contact" href="index.html#contact">Contact me <span>↗</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="project-page-hero">
+      <a class="project-back" href="index.html#projects">← BACK TO PORTFOLIO</a>
+      <div class="project-page-grid">
+        <div class="project-page-copy reveal">
+          <p class="eyebrow">PROJECT 01 · AI · COMPLIANCE · WEB</p>
+          <h1>Legal Metrology <em>Checker.</em></h1>
+          <p class="project-page-lead">An intelligent tool to verify e-commerce product listings for Legal Metrology compliance in India. It checks product details, highlights issues, and suggests corrections as per Rule 6(1)(d) of the Packaged Commodities Rules, 2011.</p>
+          <div class="tag-list"><span>Python</span><span>OCR</span><span>React</span><span>Web scraping</span></div>
+          <div class="project-page-actions">
+            <a class="button button-primary" href="https://github.com/shrishasin" target="_blank" rel="noopener noreferrer">View GitHub profile <span>↗</span></a>
+            <a class="button button-ghost" href="index.html#projects">All projects</a>
+          </div>
+        </div>
+        <div class="project-page-frame reveal">
+          <img src="assets/project-compliance-checker.jpg" alt="Legal Metrology Compliance Checker web application dashboard">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-kicker reveal">PROJECT OVERVIEW &amp; CAPABILITIES</div>
+      <div class="section-heading reveal">
+        <h2>How the <em>platform works.</em></h2>
+        <p>Built to audit packaged product listings across Indian e-commerce marketplaces against mandatory statutory declarations — including MRP, tax inclusivity, net weight units, manufacturer or marketer details, and unit pricing.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-num">01 / CAPABILITY</span>
+          <h3>Compliance Check</h3>
+          <p>Audits single product listings or batch uploads across marketplaces like Amazon, Flipkart, and Blinkit, tracking total listings, compliant vs. non-compliant counts, and overall pass/fail breakdown.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">02 / CAPABILITY</span>
+          <h3>OCR &amp; Analysis</h3>
+          <p>Extracts declarations from product URLs, multi-panel packaging photos, or captured screen regions so both text listings and label imagery can be checked automatically.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">03 / CAPABILITY</span>
+          <h3>Smart Suggestions</h3>
+          <p>Flags exact statutory findings (such as missing MRP or net quantity declarations), counts violations per item, and guides corrective action with exportable CSV and PDF audit reports.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">04 / CAPABILITY</span>
+          <h3>Rule 6(1)(d) Support</h3>
+          <p>Structured around the Department of Consumer Affairs Legal Metrology (Packaged Commodities) Rules, 2011 and Rule 6(1)(d) compliance checklist requirements.</p>
+        </article>
+      </div>
+
+      <div class="project-pager reveal">
+        <a class="pager-card" href="index.html#projects">
+          <small>← BACK</small>
+          <strong>Selected Work Overview</strong>
+        </a>
+        <a class="pager-card" href="crediverify.html">
+          <small>NEXT PROJECT →</small>
+          <strong>02 / CrediVerify</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html#home"><span class="brand-mark">S<span>.</span></span></a><p>Designed &amp; built with curiosity.</p><span>© <span id="year"></span> Shrisha Sinha</span><a class="back-top" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

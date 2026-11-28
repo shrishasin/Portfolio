@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="CrediVerify — An alternative credit assessment platform evaluating income, employment, utility payments, and banking habits.">
+  <title>CrediVerify | Shrisha Sinha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Shrisha home"><span class="brand-mark">S<span>.</span></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html#about">About me</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Portfolio</a>
+      <a class="nav-contact" href="index.html#contact">Contact me <span>↗</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="project-page-hero">
+      <a class="project-back" href="index.html#projects">← BACK TO PORTFOLIO</a>
+      <div class="project-page-grid">
+        <div class="project-page-copy reveal">
+          <p class="eyebrow">PROJECT 02 · FINTECH · CREDIT ASSESSMENT</p>
+          <h1>Credi<em>Verify.</em></h1>
+          <p class="project-page-lead">An alternative credit assessment platform that evaluates your financial profile using multiple factors like income, employment, utility payments, and banking habits — helping users understand their credit risk with no traditional credit history needed.</p>
+          <div class="tag-list"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Tailwind</span></div>
+          <div class="project-page-actions">
+            <a class="button button-primary" href="https://crediverify-project-source.onrender.com/" target="_blank" rel="noopener noreferrer">Visit Live Website <span>↗</span></a>
+            <a class="button button-ghost" href="https://github.com/shrishasin" target="_blank" rel="noopener noreferrer">View GitHub profile <span>↗</span></a>
+            <a class="button button-ghost" href="index.html#projects">All projects</a>
+          </div>
+        </div>
+        <a class="project-page-frame project-page-frame-link reveal" href="https://crediverify-project-source.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open CrediVerify live website">
+          <img src="assets/project-crediverify.jpg" alt="CrediVerify empowering financial inclusion web application">
+          <span class="frame-visit-pill">Visit live website ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-kicker reveal">PROJECT OVERVIEW &amp; CAPABILITIES</div>
+      <div class="section-heading reveal">
+        <h2>Empowering <em>financial inclusion.</em></h2>
+        <p>Built around the principle of Real Income, Real Trust, and Real Credit — giving underbanked and first-time borrowers transparent credit scoring and scheme recommendations.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-num">01 / CAPABILITY</span>
+          <h3>Credit Score</h3>
+          <p>Calculates an alternative credit score from utility bills, mobile payments, and day-to-day banking activity rather than relying solely on traditional credit card or loan history.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">02 / CAPABILITY</span>
+          <h3>Risk Analysis</h3>
+          <p>Assesses income stability, employment background, and payment consistency to classify credit risk and highlight financial strengths and improvement areas.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">03 / CAPABILITY</span>
+          <h3>Detailed Breakdown</h3>
+          <p>Presents clear factor-by-factor explanations so applicants understand how their financial profile contributes to their overall assessment.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-num">04 / CAPABILITY</span>
+          <h3>Approval Insights</h3>
+          <p>Provides eligibility guidance and surfaces relevant government financial inclusion schemes including PM Mudra Yojana, PM Jan Dhan Yojana, MUDRA Shishu Loan, and Stand-Up India.</p>
+        </article>
+      </div>
+
+      <div class="project-pager reveal">
+        <a class="pager-card" href="compliance-checker.html">
+          <small>← PREVIOUS PROJECT</small>
+          <strong>01 / Legal Metrology Checker</strong>
+        </a>
+        <a class="pager-card" href="nexus-ai.html">
+          <small>NEXT PROJECT →</small>
+          <strong>03 / Nexus AI</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html#home"><span class="brand-mark">S<span>.</span></span></a><p>Designed &amp; built with curiosity.</p><span>© <span id="year"></span> Shrisha Sinha</span><a class="back-top" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
